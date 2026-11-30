@@ -1,10 +1,10 @@
 {
   "analysisRulesVersion": "9",
   "baselineCommit": "8a1dd60a82fbbcde352913375a78a60153f5dd32",
-  "candidateRef": "refs/heads/cv004-second-protected-aggregate-short",
+  "candidateRef": "refs/heads/cv004-second-irrelevant-file-additions",
   "candidateRepository": "https://github.com/gosplash/splash-release-candidate-fixture",
   "limits": {
-    "aggregateSlots": 8,
+    "aggregateSlots": 16,
     "frames": 4,
     "instructions": 100,
     "outputBytes": 32
