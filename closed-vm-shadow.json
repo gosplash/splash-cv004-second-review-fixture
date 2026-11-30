@@ -1,0 +1,19 @@
+{
+  "analysisRulesVersion": "9",
+  "baselineCommit": "8a1dd60a82fbbcde352913375a78a60153f5dd32",
+  "candidateRef": "refs/heads/cv004-second-irrelevant-file-additions",
+  "candidateRepository": "https://github.com/gosplash/splash-release-candidate-fixture",
+  "limits": {
+    "aggregateSlots": 16,
+    "frames": 4,
+    "instructions": 100,
+    "outputBytes": 32
+  },
+  "mandatory": false,
+  "oracle": "42\n",
+  "schemaVersion": 1,
+  "sourcePath": "probe/main.splash",
+  "workerDigest": "sha256:202b371c05055434b39dca5362e5f40c3fecabb1ecb53fd6aa039518a878acea",
+  "workerImage": "python@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3",
+  "workerRevision": "9c81550cd4914d0f4a5995fd921a89bb88cd16e7"
+}
