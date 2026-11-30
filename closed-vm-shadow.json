@@ -1,7 +1,7 @@
 {
   "analysisRulesVersion": "9",
   "baselineCommit": "8a1dd60a82fbbcde352913375a78a60153f5dd32",
-  "candidateRef": "refs/heads/cv004-second-frames-over-limit",
+  "candidateRef": "refs/heads/cv004-second-output-at-limit",
   "candidateRepository": "https://github.com/gosplash/splash-release-candidate-fixture",
   "limits": {
     "aggregateSlots": 16,
